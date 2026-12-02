@@ -106,7 +106,7 @@ of the statement and skipped those inserts.
 
 ---
 
-## 2. Quick answers for the viva
+## 2. Lookups
 
 | Teacher asks | Answer (file : line) |
 |---|---|
